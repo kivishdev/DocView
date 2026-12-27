@@ -1,0 +1,6 @@
+{
+  "name": "Doc View",
+  "description": "100% offline native Android PDF and DOCX document viewer, editor, and book reader with Porcelain Editorial design, virtualized Canvas rendering, ink annotations, and lossless streaming AST editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Doc View</string>
+    <string name="brand_subtitle">Read, view &amp; edit anything</string>
+
+    <!-- Navigation & Modes -->
+    <string name="nav_pdf_engine">PDF Engine</string>
+    <string name="nav_ooxml_core">DOCX Core</string>
+
+    <!-- Empty & Launcher States -->
+    <string name="empty_pdf_title">Zero-cloud document studio</string>
+    <string name="empty_pdf_subtitle">Open any PDF directly from device storage using Android SAF. Rendering, zoom, ink, and highlights stay 100% on-device.</string>
+    <string name="action_open_pdf">Open PDF</string>
+    <string name="action_create_sample_pdf">New Sample PDF</string>
+    <string name="action_open_docx">Open DOCX</string>
+    <string name="action_create_sample_docx">New Sample DOCX</string>
+    <string name="badge_offline">Offline · No Internet</string>
+    <string name="badge_zero_webview">Native Canvas</string>
+    <string name="badge_lru_cache">LRU Page Cache</string>
+
+    <!-- PDF Viewer Controls -->
+    <string name="cd_open_document">Open PDF document</string>
+    <string name="cd_close_document">Close current document</string>
+    <string name="cd_page_jump">Jump to page</string>
+    <string name="cd_zoom_reset">Reset zoom to fit width</string>
+    <string name="cd_tool_pan">Pan and zoom mode</string>
+    <string name="cd_tool_ink">Freehand ink pen</string>
+    <string name="cd_tool_highlight">Highlighter marker</string>
+    <string name="cd_tool_eraser">Stroke eraser</string>
+    <string name="cd_undo">Undo last stroke</string>
+    <string name="cd_redo">Redo stroke</string>
+    <string name="cd_save_annotations">Save annotations</string>
+    <string name="cd_clear_page_annotations">Clear page annotations</string>
+    <string name="cd_toggle_annotations">Toggle annotation toolbar</string>
+    <string name="cd_doc_info">Document engine diagnostics</string>
+    <string name="cd_empty_illustration">Architectural paper stack and drafting pen illustration</string>
+
+    <string name="tool_pan">Pan</string>
+    <string name="tool_ink">Ink</string>
+    <string name="tool_highlight">Highlight</string>
+    <string name="tool_eraser">Erase</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_go">Go</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_done">Done</string>
+
+    <string name="dialog_jump_title">Jump to page</string>
+    <string name="dialog_jump_hint">Page number</string>
+    <string name="dialog_clear_title">Clear page annotations?</string>
+    <string name="dialog_clear_body">Removes ink strokes and highlights on this page only. The original PDF file is never modified.</string>
+    <string name="dialog_diagnostics_title">Engine Diagnostics</string>
+
+    <string name="msg_annotations_saved">Annotations saved to private sidecar</string>
+    <string name="msg_annotations_save_failed">Failed to save annotations</string>
+    <string name="msg_sample_pdf_ready">Created 4-page native test PDF</string>
+    <string name="msg_pdf_open_failed">Could not open PDF document</string>
+
+    <!-- Module 2: OOXML Core -->
+    <string name="empty_docx_title">Streaming DOCX AST Engine</string>
+    <string name="empty_docx_subtitle">Opens .docx archives via ZipFile + XmlPullParser with zero DOM allocation. Unsupported XML tags are preserved verbatim as RawXmlNode entries.</string>
+    <string name="action_save_docx_copy">Save Lossless Copy</string>
+    <string name="msg_docx_loaded">Parsed DOCX via streaming XmlPullParser</string>
+    <string name="msg_docx_saved">Lossless DOCX written atomically via XmlSerializer</string>
+    <string name="msg_docx_error">DOCX operation failed</string>
+    <string name="cd_edit_paragraph">Edit paragraph text</string>
+    <string name="cd_toggle_raw_xml">Inspect raw XML</string>
+    <string name="dialog_edit_paragraph">Edit Paragraph</string>
+</resources>
